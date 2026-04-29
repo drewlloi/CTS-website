@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #0046be;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.3);
+    margin: 10px 0;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Main Area */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #0046be, #1a73e8);
+    color: white;
+    padding: 25px;
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    letter-spacing: 1px;
+}
+
+.logo {
+    height: 38px;
+    width: auto;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+}
+
+/* Warning Box */
+.warning {
+    background: #ffcc00;
+    color: #222;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 25px 0;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Content Box */
+.content-box {
+    margin: 25px;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    max-width: 900px;
+}
+
+/* Better Titles */
+.content-box h2 {
+    font-size: 36px;
+    color: #0046be;
+    text-align: center;
+    margin-bottom: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.content-box h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #ffcc00;
+    margin: 12px auto 25px;
+    border-radius: 10px;
+}
+
+.content-box h3 {
+    font-size: 24px;
+    color: #0046be;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    padding-left: 12px;
+    border-left: 5px solid #ffcc00;
+}
+
+.content-box p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.content-box ul {
+    padding-left: 30px;
+    margin-bottom: 25px;
+}
+
+.content-box li {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* Images */
+.page-image {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Video Box */
+.video-box {
+    margin-top: 20px;
+    height: 300px;
+    border: 2px solid #3b82f6;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Mobile Layout */
+@media (max-width: 768px) {
+
+    .layout {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .sidebar {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .sidebar a {
+        display: block;
+        font-size: 16px;
+    }
+
+    .header {
+        padding: 20px;
+        font-size: 24px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        height: 32px;
+    }
+
+    .content-box {
+        margin: 12px;
+        padding: 22px;
+        max-width: none;
+    }
+
+    .content-box h2 {
+        font-size: 26px;
+        line-height: 1.2;
+    }
+
+    .content-box h3 {
+        font-size: 20px;
+    }
+
+    .content-box p,
+    .content-box li {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .page-image {
+        max-width: 100%;
+    }
+
+    .video-box {
+        height: auto;
+        min-height: 220px;
+    }
+}
